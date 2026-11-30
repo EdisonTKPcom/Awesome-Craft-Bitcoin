@@ -118,7 +118,7 @@ Reference and alternative Bitcoin full nodes. They download and validate the cha
 
 - [Bitcoin Core](https://github.com/bitcoin/bitcoin) - Connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions, and it can optionally include a wallet and graphical user interface. ![Stars](https://img.shields.io/github/stars/bitcoin/bitcoin?style=flat-square&label=%E2%AD%90)
 - [btcd](https://github.com/btcsuite/btcd) - An alternative full-node Bitcoin implementation written in Go. ![Stars](https://img.shields.io/github/stars/btcsuite/btcd?style=flat-square&label=%E2%AD%90)
-- [Floresta](https://github.com/vinteumorg/floresta) - A lightweight and embeddable Bitcoin client that can run as a standalone fully validating node or be embedded as a library. Dual-licensed MIT or Apache-2.0. ![Stars](https://img.shields.io/github/stars/vinteumorg/floresta?style=flat-square&label=%E2%AD%90)
+- [Floresta](https://github.com/getfloresta/Floresta) - A lightweight and embeddable Bitcoin client that can run as a standalone fully validating node or be embedded as a library. Dual-licensed MIT or Apache-2.0. ![Stars](https://img.shields.io/github/stars/getfloresta/Floresta?style=flat-square&label=%E2%AD%90)
 - [libbitcoin-node](https://github.com/libbitcoin/libbitcoin-node) - A libbitcoin full node that combines the network and store to download, validate and index the chain and unconfirmed transactions. The repository is under AGPL-3.0. ![Stars](https://img.shields.io/github/stars/libbitcoin/libbitcoin-node?style=flat-square&label=%E2%AD%90)
 
 ## Lightning
@@ -148,7 +148,7 @@ General-purpose Bitcoin libraries for Rust, JavaScript and Python.
 
 
 - [bitcoinjs-lib](https://github.com/bitcoinjs/bitcoinjs-lib) - A JavaScript Bitcoin library for Node.js and browsers. ![Stars](https://img.shields.io/github/stars/bitcoinjs/bitcoinjs-lib?style=flat-square&label=%E2%AD%90)
-- [python-bitcoinlib](https://github.com/petertodd/python-bitcoinlib) - A Python 3 library providing an interface to Bitcoin data structures and protocol messages, including keys, addresses, scripts, blocks and transactions. This snapshot last saw a push on 2025-03-14. ![Stars](https://img.shields.io/github/stars/petertodd/python-bitcoinlib?style=flat-square&label=%E2%AD%90)
+- [python-bitcoinlib](https://github.com/petertodd/python-bitcoinlib) - A Python 3 library providing an interface to Bitcoin data structures and protocol messages, including keys, addresses, scripts, blocks and transactions. This snapshot last saw a push on 2025-03-14. Stale: last push 2025-03-14, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/petertodd/python-bitcoinlib?style=flat-square&label=%E2%AD%90)
 - [rust-bitcoin](https://github.com/rust-bitcoin/rust-bitcoin) - A Rust library for Bitcoin data structures and protocol types. The repository is dedicated under CC0 1.0, a public-domain dedication that is not an OSI licence. ![Stars](https://img.shields.io/github/stars/rust-bitcoin/rust-bitcoin?style=flat-square&label=%E2%AD%90)
 
 ## Explorers and indexers
