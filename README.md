@@ -116,6 +116,7 @@ These badge counts are ESTIMATE tallies of the SPDX identifier recorded for each
 Reference and alternative Bitcoin full nodes. They download and validate the chain; this is not a hosted node service.
 
 
+- [Bitcoin 2050](https://github.com/bitcoin-2050/node) - A Bitcoin node written in Rust that receives every block, checks it and refuses the false ones, keeps a wallet and gives work to miners. The repository is under AGPL-3.0. ![Stars](https://img.shields.io/github/stars/bitcoin-2050/node?style=flat-square&label=%E2%AD%90)
 - [Bitcoin Core](https://github.com/bitcoin/bitcoin) - Connects to the Bitcoin peer-to-peer network to download and fully validate blocks and transactions, and it can optionally include a wallet and graphical user interface. ![Stars](https://img.shields.io/github/stars/bitcoin/bitcoin?style=flat-square&label=%E2%AD%90)
 - [btcd](https://github.com/btcsuite/btcd) - An alternative full-node Bitcoin implementation written in Go. ![Stars](https://img.shields.io/github/stars/btcsuite/btcd?style=flat-square&label=%E2%AD%90)
 - [Floresta](https://github.com/getfloresta/Floresta) - A lightweight and embeddable Bitcoin client that can run as a standalone fully validating node or be embedded as a library. Dual-licensed MIT or Apache-2.0. ![Stars](https://img.shields.io/github/stars/getfloresta/Floresta?style=flat-square&label=%E2%AD%90)
